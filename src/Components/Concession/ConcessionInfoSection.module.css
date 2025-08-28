@@ -1,0 +1,107 @@
+.concessionsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 15px;
+}
+
+.applyCouponLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.applyCouponLabel label {
+  font-weight: 600;
+  font-size: 14px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, #bbb, transparent);
+}
+
+.couponSection {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.couponSection input {
+  border-radius: 51px !important;
+  padding: 10px !important;
+}
+
+.applyBtn {
+  background-color: #8a6df1 !important;
+  text-transform: none;
+  border-radius: 51px !important;
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.07);
+}
+
+.concessionsFields {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.concessionInput {
+  display: flex;
+  flex-direction: column;
+}
+
+.yesnoDropdownRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.yesnoSection {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.yesnoButtons {
+  display: flex;
+  gap: 15px;
+}
+
+.yesnoButtons button {
+  border-radius: 51px;
+}
+
+.dropdownSection {
+  flex: 1;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+.proceedBtn {
+  display: flex;
+  justify-content: center;
+}
+
+.nextBtn {
+  color: #F6F8F9;
+  border: none;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 24px;
+  letter-spacing: -0.072px;
+  display: inline-flex;
+  padding: 8px 34px;
+  align-items: center;
+  gap: 4px;
+  transition: background-color 0.3s ease;
+  border-radius: 6px;
+  background-color: #3425FF;
+}
